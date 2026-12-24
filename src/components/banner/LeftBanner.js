@@ -19,8 +19,8 @@ const EASE = [0.16, 1, 0.3, 1];
 const LeftBanner = () => {
   const [titleIndex, setTitleIndex] = useState(0);
   const reduce = useReducedMotion();
-  const resumeEnPdfUrl = `${process.env.PUBLIC_URL}/cv-en.html`;
-  const resumeArPdfUrl = `${process.env.PUBLIC_URL}/cv-ar.html`;
+  const resumeEnPdfUrl = `${process.env.PUBLIC_URL}/Akram_Almnajed_CV_EN.pdf`;
+  const resumeArPdfUrl = `${process.env.PUBLIC_URL}/Akram_Almnajed_CV_AR.pdf`;
 
   useEffect(() => {
     const interval = setInterval(() => {
