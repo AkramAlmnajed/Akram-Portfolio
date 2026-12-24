@@ -9,7 +9,7 @@ import {
 } from "react-icons/si";
 
 const titles = [
-  "Front-End Web Developer",
+  "Full-Stack Developer",
   "React / Next.js Developer",
   "Software Engineer",
 ];
@@ -19,10 +19,8 @@ const EASE = [0.16, 1, 0.3, 1];
 const LeftBanner = () => {
   const [titleIndex, setTitleIndex] = useState(0);
   const reduce = useReducedMotion();
-  const resumeEnPdfUrl =
-    "https://drive.google.com/file/d/1OpByZ8IiTcgP_ujJ-3wSxUexp3Z7g5v4/view?usp=sharing";
-  const resumeArPdfUrl =
-    "https://drive.google.com/file/d/1HV34_7ykLHs1JSqY_gCxuPsxJ38BCQ34/view?usp=sharing";
+  const resumeEnPdfUrl = `${process.env.PUBLIC_URL}/Akram_Almnajed_CV_EN.pdf`;
+  const resumeArPdfUrl = `${process.env.PUBLIC_URL}/Akram_Almnajed_CV_AR.pdf`;
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -42,7 +40,7 @@ const LeftBanner = () => {
         >
           <span aria-hidden="true" className="h-px w-10 bg-accent" />
           <p className="font-monoFont text-mono uppercase tracking-[0.2em] text-inkMuted">
-            Front-End Engineering
+            Full-Stack Engineering
           </p>
         </motion.div>
 
@@ -86,11 +84,11 @@ const LeftBanner = () => {
           transition={{ duration: 0.8, delay: 0.15, ease: EASE }}
           className="font-bodyFont text-base md:text-bodyLg leading-relaxed text-inkMuted max-w-[60ch]"
         >
-          Front-End Web Developer with 3+ years of experience delivering
-          production-grade applications in React.js, Next.js, and TypeScript.
-          Currently contributing to Thiqa Education on a large online school
-          platform while building scalable interfaces and integrating APIs
-          across modern backend stacks.
+          Full-Stack Developer with 4+ years of experience delivering
+          production-grade applications in React.js, Next.js, TypeScript and
+          Laravel. Currently running 6 production platforms at VIP Car
+          Rental and contributing part-time to Thiqa Education, based in
+          Damascus and open to remote roles or relocation.
         </motion.p>
       </div>
 
@@ -115,7 +113,7 @@ const LeftBanner = () => {
               <FaGithub />
             </a>
             <a
-              href="https://www.linkedin.com/in/akram-almnajed-5a06801a6/"
+              href="https://www.linkedin.com/in/akram-almnajed/"
               target="_blank"
               rel="noopener noreferrer"
               className="bannerIcon"

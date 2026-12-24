@@ -8,6 +8,20 @@ import ProjectsCard from "./ProjectsCard";
 // external/visit glyph for live sites, so the affordance always matches the URL.
 const projectsData = [
   {
+    title: "VIP Car Rental — Production Platforms",
+    des: "Six production platforms for a Dubai car-rental group; rebuilt one solo as a headless Laravel 12 API with a React/TypeScript CMS and prerendered site: 1,072 pages in 8 languages, ~970 tests, Lighthouse mobile 94-96, AI translation and writing-assistant features in the CMS.",
+    githubLink: "https://github.com/AkramAlmnajed",
+    tags: ["React.js", "TypeScript", "Laravel", "AI Features"],
+    visibility: "Professional Project",
+  },
+  {
+    title: "Kirigami — React / Next.js Scaffolding CLI",
+    des: "Open-source CLI that scaffolds production-ready React and Next.js projects on a Feature-Sliced Design structure — path aliases, linting, stack options, state management, testing, i18n and animations in one command. Built in TypeScript.",
+    githubLink: "https://github.com/AkramAlmnajed/KIRIGAMI",
+    tags: ["TypeScript", "CLI", "Next.js", "Open Source"],
+    visibility: "Public Repository",
+  },
+  {
     title: "Shahek — Mobile App (React Native)",
     des: "Cross-platform mobile app built with React Native (Expo) and TypeScript — real-time chat over WebSockets, AI image generation, and Laravel REST API integration, shipped from Figma design to a published release.",
     githubLink: "https://github.com/AkramAlmnajed/shahek-mobile-ReactNative",
