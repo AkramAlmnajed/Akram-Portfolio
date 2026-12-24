@@ -5,14 +5,26 @@ import ResumeCard from "./ResumeCard";
 const experienceData = [
   {
     title: "Full-Stack Developer",
+    company: "VIP Car Rental",
+    period: "May 2026 - Present",
+    employmentType: "Full-time",
+    location: "Dubai-based group, Damascus office",
+    highlights: [
+      "Build and maintain 6 production platforms in React.js, Laravel, PHP and WordPress for a Dubai car-rental group: public booking sites, internal admin panels and mobile interfaces.",
+      "Rebuilt one platform solo as a headless Laravel 12 API with a React/TypeScript CMS and a prerendered React site: 1,072 pages in 8 languages, ~970 back-end tests plus Playwright suites, Lighthouse mobile 94-96.",
+      "Built AI features into the CMS (translation into 7 languages and a writing assistant with a facts guard), cut one page's database queries from 1,189 to 449 and main JavaScript from 755 KB to 247 KB, and resolve production issues with Sentry monitoring.",
+    ],
+  },
+  {
+    title: "Full-Stack Developer",
     company: "Shahek",
-    period: "Dec 2025 - Present",
+    period: "Dec 2025 - May 2026",
     employmentType: "Full-time, On-site",
     location: "Damascus, Syria",
     highlights: [
       "Delivered a full-stack product end to end across versions 1 and 2 (~6 months) — a React Native mobile app, a React.js dashboard, and a Laravel (PHP) REST API — from Figma design to production.",
       "Containerized the stack with Docker and built a CI/CD pipeline for automated builds and deployment, and integrated generative-AI image models with a real-time chat feature over WebSockets on a microservices architecture.",
-      "Diagnosed and resolved performance bottlenecks across the stack, cutting load times by ~45%; currently hardening the company's WordPress site against fraud and phishing and developing an AI chatbot.",
+      "Diagnosed and resolved performance bottlenecks across the stack, cutting load times by ~45%; also hardened the company's WordPress site against fraud and phishing and developing an AI chatbot.",
     ],
   },
   {
@@ -30,7 +42,7 @@ const experienceData = [
   {
     title: "React.js / Next.js Developer",
     company: "Freelance",
-    period: "Jul 2023 - Present",
+    period: "Apr 2023 - Present",
     employmentType: "Contract",
     location: "Damascus, Syria",
     highlights: [

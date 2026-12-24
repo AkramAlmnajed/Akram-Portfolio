@@ -6,6 +6,13 @@ import useCardHover from "../layouts/useCardHover";
 
 const learningItems = [
   {
+    title: "Python Certificate",
+    provider: "University of Michigan via Coursera",
+    year: "2019",
+    summary:
+      "Python programming certificate completed online, from core syntax to structured problem solving and data handling.",
+  },
+  {
     title: "React.js Development",
     provider: "Tarmeez Academy",
     year: "2023",
@@ -87,9 +94,9 @@ const Credentials = () => {
             </p>
           </div>
           <p className="font-bodyFont text-inkMuted leading-relaxed">
-            Completed software engineering studies with a strong focus on
-            practical software architecture, modern web development, and
-            maintainable implementation patterns.
+            Completed software engineering studies (grade: Good, 71.08) with
+            a strong focus on practical software architecture, modern web
+            development, and maintainable implementation patterns.
           </p>
         </motion.article>
 
